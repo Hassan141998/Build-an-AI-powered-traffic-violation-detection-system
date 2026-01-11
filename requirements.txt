@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+ultralytics
+paddlepaddle
+paddleocr
+opencv-python-headless
+python-multipart
+sqlalchemy
+python-dotenv
+requests
+pydantic-settings
